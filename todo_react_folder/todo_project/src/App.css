@@ -1,0 +1,97 @@
+/* Heading */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Add Task Box */
+.add-box {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.add-box input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.add-box input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.add-box button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.add-box button:hover {
+  background-color: #45a049;
+}
+
+/* Task Grid */
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 20px 40px 20px;
+}
+
+/* Task Card */
+.task-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-5px);
+}
+
+.task-card h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.task-card p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Task Buttons */
+.task-card button {
+  padding: 6px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.task-card button:first-of-type {
+  background-color: #2196f3;
+  color: white;
+}
+
+.task-card button:last-of-type {
+  background-color: #f44336;
+  color: white;
+}
+
+.task-card button:hover {
+  opacity: 0.8;
+}
